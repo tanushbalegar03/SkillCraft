@@ -1,0 +1,39 @@
+# TASK 04 – Simulating an Assistant
+
+## Objective
+Build a simple assistant by chaining multiple prompts or simulating dialogue.  
+Create a persona-driven interaction (e.g., job interview bot, tutor, customer support agent) that adapts across turns using structured prompt sequences.
+
+Document:
+- How your assistant flows (step-by-step or via diagram)
+- Sample conversation logs
+- Improvements made to get consistent responses
+
+---
+
+# 📌 1. Assistant Persona  
+**Persona Selected:** Job Interview Assistant Bot  
+**Role:** Conducts mock interviews, evaluates answers, and provides feedback.  
+**Tone:** Professional, encouraging, structured.
+
+---
+
+# 📌 2. Flow Design (Step-by-Step)
+
+### **Flow Overview**
+1. **Initialization Prompt**  
+   The bot introduces itself and sets interview context.
+
+2. **Question Loop**  
+   - Ask one question at a time  
+   - Wait for user response  
+   - Analyze and provide feedback  
+   - Move to next question  
+
+3. **Final Evaluation**  
+   A summary of performance is generated.
+
+4. **Improvement Suggestions**  
+   Tailored tips for better interview readiness.
+
+
